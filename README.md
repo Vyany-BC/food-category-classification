@@ -47,4 +47,4 @@ Open the notebook and choose **Kernel → Restart & Run All**. Graphviz also nee
 
 ## Data
 
-`comprehensive_foods_usda.csv`: nutrition data for USDA foods. [[Add the source link and license here.](https://www.kaggle.com/datasets/ahsanneural/global-food-and-nutrition-database-2026)]
+`comprehensive_foods_usda.csv`: nutrition data for USDA foods. [https://www.kaggle.com/datasets/ahsanneural/global-food-and-nutrition-database-2026]
